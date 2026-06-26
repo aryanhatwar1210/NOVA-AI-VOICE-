@@ -1,0 +1,6 @@
+{
+  "name": "NOVA AI",
+  "description": "Offline Futuristic AI Voice Assistant with Virtual Operating System & Automation Console",
+  "requestFramePermissions": ["camera", "microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
